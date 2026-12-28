@@ -1,0 +1,20 @@
+# Lean / Lake build caches and upstream clones
+.lake/
+abc_conjectures/.lake/
+abc_conjectures/upstream_oai/
+*.olean
+*.ilean
+*.olean.private
+*.c
+*.o
+*.setup.json
+
+# Python / PARI / OS / IDE artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
