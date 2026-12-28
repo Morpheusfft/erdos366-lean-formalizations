@@ -5,7 +5,7 @@
 [![Kernel Verified](https://img.shields.io/badge/leanchecker-EXIT%200%20%7C%200%20sorry%20%7C%200%20warnings-brightgreen.svg)](#verification--reproduction)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-This repository contains two complementary, 100% machine-checked Lean 4 formalization suites—accompanied by independent Python + PARI/GP 2.19.1 verification certificates and bilingual technical reports:
+This repository contains two complementary, 100% machine-checked Lean 4 formalization suites—accompanied by independent Python + PARI/GP 2.19.1 verification certificates and detailed English proof documentation:
 
 1. **Effective-ABC Conjectures Suite (`abc_conjectures/`, Lean 4.34.1 + Mathlib + `leanchecker`)**:
    Links the unmodified upstream OpenAI effective $abc$ formalization `OAI.NumberTheory.ABC.Effective.log_radical_bound` (`github.com/openai/math`, commit `25d68c071b4859f800ddbe07a3d51f37830104d2`) with self-contained elementary number theory to mechanically verify **29 main theorems** (**0 errors, 0 warnings, 0 `sorry`, strictly standard axioms `[propext, Classical.choice, Quot.sound]`, independently re-verified by `lake env leanchecker`**):
@@ -197,9 +197,8 @@ Independent of $abc$ and Mathlib (using only Lean 4.33.1 core `import Lean`), Ro
 ├── certs/                             # Independent Python + PARI/GP 2.19.1 empirical/certificate scripts
 │   ├── classical_conjectures_abc_cert.py
 │   └── ... (Rounds 21 & 23–32 cert scripts)
-├── proofs/
-│   └── Erdos366.erdos_366.variants.weaker.lean  # Original open Erdős #366 target (untouched, contains `sorry`)
-└── docs/zh/                           # Detailed Chinese technical reports & Master Index (Rounds 21–33)
+└── proofs/
+    └── Erdos366.erdos_366.variants.weaker.lean  # Original open Erdős #366 target (untouched, contains `sorry`)
 ```
 
 ---
@@ -259,6 +258,6 @@ Specifically, **Antigravity** assisted with:
 - Designing and structuring proof architectures across Rounds 21–33 (including the polymorphic-`B` pure-`Nat` effective-ABC wrapper, Erdős 1932 primorial formalization, Silverman $\mathbb{Z}/p^2\mathbb{Z}$ lifting, Hurwitz $41/42$ + `fermatLastTheoremThree` Beal closure, ideal-free class-number $h \in \{1,2,3,4,6\}$ imaginary quadratic descent engines, and pure-kernel computational certificates);
 - Writing, debugging, and optimizing Lean 4.34.1 and Bare Lean 4.33.1 proof code to zero errors, zero warnings, and zero custom axioms;
 - Authoring independent Python + PARI/GP 2.19.1 empirical verification scripts and automated Four-Layer audit pipelines;
-- Drafting bilingual technical documentation (English `README.md` / `PROOF_ARCHITECTURE.md` and Chinese round reports).
+- Drafting technical documentation (`README.md` and `PROOF_ARCHITECTURE.md`).
 
 All mathematical claims are backed directly by machine-checked Lean 4 kernels (`lean` / `lake build` / `leanchecker`) and reproducible verification scripts; final direction, scope choices, and editorial oversight were provided by the human author.
