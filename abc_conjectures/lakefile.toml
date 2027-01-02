@@ -21,3 +21,9 @@ name = "Erdos366Unconditional"
 
 [[lean_lib]]
 name = "ClassicalConjecturesFromABC"
+
+[[lean_lib]]
+name = "ClassicalConjecturesFromABCPart2"
+
+[[lean_lib]]
+name = "ClassicalConjecturesFromABCPart3"
